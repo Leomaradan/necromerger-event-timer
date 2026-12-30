@@ -1,6 +1,5 @@
 import type { EventTemplate } from '../types'
 
-/** Placeholder data, only listed by the dev server. Copy this file to add a template. */
 export const siblingRivalry: EventTemplate = {
   id: 'siblingRivalry',
   name: 'Sibling Rivalry',
