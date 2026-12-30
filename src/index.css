@@ -1,0 +1,203 @@
+:root {
+  color-scheme: dark;
+  --bg: #17141f;
+  --surface: #231e30;
+  --border: #3d3551;
+  --text: #ece8f4;
+  --muted: #a89fbd;
+  --accent: #8fd460;
+  --late: #ffab6b;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  line-height: 1.2;
+}
+
+h2,
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+input[type='datetime-local'] {
+  padding: 0.5rem 0.75rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+button.primary {
+  color: #14210b;
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  display: block;
+  height: 100%;
+  padding: 1rem;
+  color: inherit;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.card:hover {
+  border-color: var(--accent);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.toolbar > button:last-child {
+  margin-left: auto;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.milestones {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+}
+
+.milestones th,
+.milestones td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.milestones thead th {
+  color: var(--muted);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.milestones tbody tr {
+  border-top: 1px solid var(--border);
+}
+
+.milestones tbody th {
+  min-width: 11rem;
+  font-weight: 600;
+}
+
+.milestones label {
+  cursor: pointer;
+}
+
+.milestones input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0.125rem 0 0;
+  accent-color: var(--accent);
+}
+
+.milestones .numeric,
+.milestones .amount {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.milestones .amount {
+  text-align: right;
+}
+
+.milestones .carried {
+  color: var(--muted);
+}
+
+.milestones .next {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.milestones .done {
+  opacity: 0.6;
+}
+
+.milestones .done label {
+  text-decoration: line-through;
+}
+
+.countdown {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.countdown.late {
+  color: var(--late);
+}
+
+.milestones .description {
+  font-weight: 400;
+}
